@@ -35,6 +35,7 @@
 | 第5弾 MAKTUB | `docs/art/maktub.jpg` | ChatGPT生成(2026-10-07、チャット添付で受領・1254px原画をリサイズ)。ジャケットの雰囲気を参考にしつつ構図は別物。モノクロの夜、川沿いの高架下に蛍光灯ひとつ、水面の反射。セリフ体の「M A K T U B」と「JJJ 全曲解説 SERIES 05」 |
 | 第4弾 梔子 | `docs/art/kuchinashi.jpg` | ChatGPT生成(2026-09-07、`add-img-kuchinashi` ブランチ経由で受領、1254px原画をリサイズ)。白い梔子の花の向こうに夕暮れの団地(3-7号棟)、空には飛行機雲。「KOHH 梔子 全曲解説 SERIES 04」タイポグラフィ |
 | 第6弾 TIMELESS | `docs/art/timeless.jpg` | ChatGPT生成(2026-10-25、チャット添付で受領・1254px原画をリサイズ)。モノクロ、夕暮れの長崎の石畳の坂と街灯、港と船、坂の上から街を見下ろす後ろ姿、針のない時計、路面電車の光の筋。「T I M E L E S S / KOHJIYA / Japan Island State / 全曲解説 SERIES 06」タイポグラフィ(「Japan Island State」はレーベルISLAND STATEを想起させる文言) |
+| 第7弾 The Arrival | `docs/art/arrival.jpg` | ChatGPT生成(2026-11-27、チャット添付で受領・1254px原画をリサイズ)。夜の空港、着陸直前の旅客機とランディングライト、奥へ一直線に伸びる滑走路の誘導灯、地平線の夜景と残照、フェンス越しに見上げる後ろ姿のシルエット。「T H E  A R R I V A L / AKLO 全曲解説 SERIES 07」タイポグラフィ |
 
 > アートワークはChatGPT等で生成した画像を 3000×3000 のJPEGに整形して使う運用。`tools/make_art.py` はフォールバック用のプログラム生成版(出力先は `docs/art_generated/` で、本番ファイルは上書きしない)。
 
@@ -326,7 +327,7 @@
 # 第7弾: AKLO『The Arrival』(⬜未着手)
 アルバム: 2014年9月3日 / 2ndアルバム / レーベル: One Year War Music(BACHLOGIC率いる) / 全12曲(配信のBonus Track Versionは13曲目に「Break the Records (Remix)」、TSUTAYA限定盤はボーナス3曲)。前作=2012年のデビュー作『THE PACKAGE』(配信チャート1位)。AKLO=日本とメキシコにルーツ(第2弾#5「Rollin'」の客演として既出)。2026年11月13日、ZORNとのツーマン「A2Z 2026」(東京ガーデンシアター、6年ぶり)。
 > 第7弾の選定理由(2026-11-19): ユーザー指定。TIMELESS(時代を超えることを掲げた新作)→発表から12年経った作品で「時代を超える」を確かめる流れ。第2弾ZORNからの縁。
-> ⚠️ 着手前に必ず再確認: 各曲のプロデューサー(BACHLOGIC中心か)、「RGTO」の客演表記(SALU、H.Teflon=鋼田テフロン、K DUB SHINE)、MV曲、収録時間。アートワーク `docs/art/arrival.jpg` を用意すること(実在ジャケットの複製は不可)。
+> ⚠️ 着手前に必ず再確認: 各曲のプロデューサー(BACHLOGIC中心か)、「RGTO」の客演表記(SALU、H.Teflon=鋼田テフロン、K DUB SHINE)、MV曲、収録時間。アートワーク `docs/art/arrival.jpg` は2026-11-27に配置済み。
 
 | # | 曲名 | ステータス | メモ |
 |---|------|-----------|------|

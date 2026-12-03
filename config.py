@@ -37,8 +37,9 @@ GEMINI_MODEL = _env("GEMINI_MODEL", "gemini-2.0-flash")
 GROQ_MODEL = _env("GROQ_MODEL", "llama-3.3-70b-versatile")
 
 # --- TTS設定 ---
-# 【重要】完全無料・フェアユースモデル。変更しないこと。
-FISH_AUDIO_MODEL = "s2.1-pro-free"
+# 【重要】完全無料・フェアユースモデルを使うこと(有料モデルにはしない)。
+# 2026-12-03 に s2.1-pro-free から s3-pro-free(S3 Proの無料版)へ切り替え(ユーザー指示)。
+FISH_AUDIO_MODEL = "s3-pro-free"
 FISH_AUDIO_API_URL = "https://api.fish.audio/v1/tts"
 # 使いたい音声のリファレンスID(Fish Audioのボイスライブラリから取得)。
 # 既定は姉妹番組と同じ声。変える場合は環境変数で上書きする。
